@@ -1,0 +1,13 @@
+{
+  "name": "Industrial AI Academy — 6 Month Plan",
+  "short_name": "Industrial AI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#101f35",
+  "description": "A six-month Industrial AI learning tracker for mechanical engineers and power plant professionals.",
+  "icons": [
+    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
